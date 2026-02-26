@@ -7,6 +7,7 @@ import Garage from "./pages/Garage";
 import SignUp from "./pages/SignUp";
 import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
+import ScrollToTop from "./components/ScrollToTop";
 
 function AppContent() {
   const location = useLocation();
@@ -32,6 +33,9 @@ function AppContent() {
           <Route path="/login" element={<Login />} />
           <Route path="/dashboard" element={<Dashboard />} />
         </Routes>
+
+        {/* Adds a scroll-to-top floating button globally */}
+        <ScrollToTop />
       </div>
     </>
   );
